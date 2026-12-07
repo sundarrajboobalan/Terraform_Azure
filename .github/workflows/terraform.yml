@@ -1,4 +1,4 @@
-name: Terraform Azure VM Deployment
+name: Terraform Azure VM Creation
 
 on:
   push:
