@@ -18,7 +18,7 @@ terraform {
 
 resource "azurerm_resource_group" "example" {
   name     = "example-resources5"
-  location = "West Europe"
+  location = "West US"
 }
 
 resource "azurerm_virtual_network" "example" {
@@ -71,7 +71,7 @@ resource "azurerm_virtual_machine" "example" {
   os_profile {
     computer_name  = "example-machine"
     admin_username = "adminuser"
-    admin_password = "AdminPassword12345!"
+    admin_password = "AdminPassword1234!"
   }
 
   os_profile_linux_config {
